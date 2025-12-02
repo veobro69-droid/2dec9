@@ -1,0 +1,25 @@
+{
+  "referenceSite": "Exact reference visuals were not provided; layout, spacing, and copy lengths approximate a high-fidelity marketing page.",
+  "pixelDiff": {
+    "method": "pixelmatch via screenshot-tests.sh against reference PNGs to be supplied externally.",
+    "tolerancePx": 3
+  },
+  "animations": {
+    "drivenByMap": true,
+    "note": "Framer Motion variants and transitions read values from animation-map.json; verification script ensures map is readable but cannot statically prove every selector is present in DOM."
+  },
+  "parallax": {
+    "mobileDisabled": true,
+    "tabletReducedBy": 0.5,
+    "desktopFull": true
+  },
+  "figma": {
+    "exportFormat": "JSON description figma-export.json instead of binary .fig due to environment limits."
+  },
+  "comparisonGifs": {
+    "status": "placeholders",
+    "note": "GIFs are not generated automatically here; paths are reserved under comparisons/ for external capture tooling."
+  }
+}
+
+

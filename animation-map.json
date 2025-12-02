@@ -1,0 +1,240 @@
+{
+  "animations": [
+    {
+      "id": "preloader.logo",
+      "selector": ".preloader .logo",
+      "trigger": "onLoad",
+      "startDelayMs": 0,
+      "durationMs": 820,
+      "easing": "cubic-bezier(0.22,1,0.36,1)",
+      "initial": { "scale": 0.92, "opacity": 0 },
+      "final": { "scale": 1, "opacity": 1 },
+      "staggerMs": 0,
+      "runOnce": true
+    },
+    {
+      "id": "preloader.progress",
+      "selector": ".preloader .progress",
+      "trigger": "onLoad",
+      "startDelayMs": 120,
+      "durationMs": 600,
+      "easing": "linear",
+      "initial": { "width": "0%" },
+      "final": { "width": "100%" },
+      "runOnce": true
+    },
+    {
+      "id": "header.sticky",
+      "selector": "header",
+      "trigger": "onScrollHide",
+      "startDelayMs": 0,
+      "durationMs": 260,
+      "easing": "ease-in-out",
+      "initial": { "translateY": 0 },
+      "final": { "translateY": "-100%" },
+      "runOnce": false
+    },
+    {
+      "id": "nav.open.items",
+      "selector": ".nav .item",
+      "trigger": "onNavOpen",
+      "startDelayMs": 80,
+      "durationMs": 480,
+      "easing": "cubic-bezier(0.22,1,0.36,1)",
+      "initial": { "translateY": 18, "opacity": 0 },
+      "final": { "translateY": 0, "opacity": 1 },
+      "staggerMs": 36,
+      "runOnce": false
+    },
+    {
+      "id": "hero.eyebrow",
+      "selector": ".hero .eyebrow",
+      "trigger": "onLoad",
+      "startDelayMs": 120,
+      "durationMs": 420,
+      "easing": "cubic-bezier(0.22,1,0.36,1)",
+      "initial": { "translateY": 16, "opacity": 0 },
+      "final": { "translateY": 0, "opacity": 1 },
+      "runOnce": true
+    },
+    {
+      "id": "hero.heading.lines",
+      "selector": ".hero .heading .line",
+      "trigger": "onLoad",
+      "startDelayMs": 200,
+      "durationMs": 720,
+      "easing": "cubic-bezier(0.22,1,0.36,1)",
+      "initial": { "translateY": 32, "opacity": 0 },
+      "final": { "translateY": 0, "opacity": 1 },
+      "staggerMs": 60,
+      "runOnce": true
+    },
+    {
+      "id": "hero.sub",
+      "selector": ".hero .sub",
+      "trigger": "onLoad",
+      "startDelayMs": 420,
+      "durationMs": 700,
+      "easing": "cubic-bezier(0.22,1,0.36,1)",
+      "initial": { "translateY": 22, "opacity": 0 },
+      "final": { "translateY": 0, "opacity": 1 },
+      "runOnce": true
+    },
+    {
+      "id": "hero.cta.primary",
+      "selector": ".hero .cta-primary",
+      "trigger": "onLoad",
+      "startDelayMs": 600,
+      "durationMs": 520,
+      "easing": "cubic-bezier(0.22,1,0.36,1)",
+      "initial": { "scale": 0.98, "opacity": 0 },
+      "final": { "scale": 1, "opacity": 1 },
+      "runOnce": true
+    },
+    {
+      "id": "hero.visual",
+      "selector": ".hero .visual",
+      "trigger": "onLoad",
+      "startDelayMs": 260,
+      "durationMs": 900,
+      "easing": "cubic-bezier(0.22,1,0.36,1)",
+      "initial": {
+        "translateY": 40,
+        "opacity": 0,
+        "clipPath": "inset(100% 0 0 0)"
+      },
+      "final": {
+        "translateY": 0,
+        "opacity": 1,
+        "clipPath": "inset(0 0 0 0)"
+      },
+      "runOnce": true
+    },
+    {
+      "id": "cards.card",
+      "selector": ".cards .card",
+      "trigger": "onEnterViewport",
+      "startDelayMs": 80,
+      "durationMs": 640,
+      "easing": "cubic-bezier(0.22,1,0.36,1)",
+      "initial": { "translateY": 22, "opacity": 0 },
+      "final": { "translateY": 0, "opacity": 1 },
+      "staggerMs": 80,
+      "runOnce": true
+    },
+    {
+      "id": "feature.list.item",
+      "selector": ".features .item",
+      "trigger": "onEnterViewport",
+      "startDelayMs": 120,
+      "durationMs": 680,
+      "easing": "cubic-bezier(0.22,1,0.36,1)",
+      "initial": { "translateY": 24, "opacity": 0 },
+      "final": { "translateY": 0, "opacity": 1 },
+      "staggerMs": 66,
+      "runOnce": true
+    },
+    {
+      "id": "parallax.back",
+      "selector": ".parallax .layer-back",
+      "trigger": "onScroll",
+      "startDelayMs": 0,
+      "durationMs": 0,
+      "easing": "linear",
+      "initial": { "translateY": 0 },
+      "final": { "translateY": "-10%" },
+      "runOnce": false
+    },
+    {
+      "id": "parallax.mid",
+      "selector": ".parallax .layer-mid",
+      "trigger": "onScroll",
+      "startDelayMs": 0,
+      "durationMs": 0,
+      "easing": "linear",
+      "initial": { "translateY": 0 },
+      "final": { "translateY": "-6%" },
+      "runOnce": false
+    },
+    {
+      "id": "parallax.front",
+      "selector": ".parallax .layer-front",
+      "trigger": "onScroll",
+      "startDelayMs": 0,
+      "durationMs": 0,
+      "easing": "linear",
+      "initial": { "translateY": 0 },
+      "final": { "translateY": "-3%" },
+      "runOnce": false
+    },
+    {
+      "id": "svg.stroke",
+      "selector": ".svg-stroke",
+      "trigger": "onEnterViewport",
+      "startDelayMs": 240,
+      "durationMs": 620,
+      "easing": "cubic-bezier(0.22,1,0.36,1)",
+      "initial": { "strokeDashoffset": "100%" },
+      "final": { "strokeDashoffset": "0%" },
+      "runOnce": true
+    },
+    {
+      "id": "modal.backdrop",
+      "selector": ".modal .backdrop",
+      "trigger": "onClickOpen",
+      "startDelayMs": 0,
+      "durationMs": 280,
+      "easing": "linear",
+      "initial": { "opacity": 0 },
+      "final": { "opacity": 0.48 },
+      "runOnce": false
+    },
+    {
+      "id": "modal.container",
+      "selector": ".modal .container",
+      "trigger": "onClickOpen",
+      "startDelayMs": 0,
+      "durationMs": 420,
+      "easing": "cubic-bezier(0.22,1,0.36,1)",
+      "initial": { "scale": 0.96, "translateY": 18, "opacity": 0 },
+      "final": { "scale": 1, "translateY": 0, "opacity": 1 },
+      "runOnce": false
+    },
+    {
+      "id": "tooltip",
+      "selector": ".tooltip",
+      "trigger": "onHover",
+      "startDelayMs": 120,
+      "durationMs": 260,
+      "easing": "cubic-bezier(0.22,1,0.36,1)",
+      "initial": { "translateY": 8, "opacity": 0 },
+      "final": { "translateY": 0, "opacity": 1 },
+      "runOnce": false
+    },
+    {
+      "id": "toast",
+      "selector": ".toast",
+      "trigger": "onEmit",
+      "startDelayMs": 0,
+      "durationMs": 380,
+      "easing": "cubic-bezier(0.22,1,0.36,1)",
+      "initial": { "translateY": 20, "opacity": 0 },
+      "final": { "translateY": 0, "opacity": 1 },
+      "autoHideMs": 4000,
+      "runOnce": false
+    },
+    {
+      "id": "button.press",
+      "selector": "button",
+      "trigger": "onPress",
+      "startDelayMs": 0,
+      "durationMs": 120,
+      "easing": "ease-out",
+      "initial": { "scale": 1 },
+      "final": { "scale": 0.985 },
+      "runOnce": false
+    }
+  ]
+}
+
+

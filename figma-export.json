@@ -1,0 +1,41 @@
+{
+  "file": "pixel-motion-site",
+  "description": "Figma-compatible JSON describing layout and component states.",
+  "frame": {
+    "name": "Landing Page",
+    "size": { "width": 1440, "height": 3600 },
+    "sections": [
+      {
+        "name": "Hero",
+        "type": "frame",
+        "layout": {
+          "columns": 2,
+          "leftWidthPercent": 52,
+          "rightWidthPercent": 48
+        }
+      },
+      {
+        "name": "Parallax",
+        "type": "frame"
+      },
+      {
+        "name": "Features",
+        "type": "frame"
+      },
+      {
+        "name": "Cards",
+        "type": "frame"
+      },
+      {
+        "name": "Modal",
+        "type": "component"
+      },
+      {
+        "name": "Footer",
+        "type": "frame"
+      }
+    ]
+  }
+}
+
+

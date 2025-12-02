@@ -1,0 +1,23 @@
+id,selector,trigger,startDelayMs,durationMs,easing,initial,final,staggerMs,runOnce,autoHideMs
+preloader.logo,".preloader .logo",onLoad,0,820,"cubic-bezier(0.22,1,0.36,1)","{""scale"":0.92,""opacity"":0}","{""scale"":1,""opacity"":1}",0,true,
+preloader.progress,".preloader .progress",onLoad,120,600,"linear","{""width"":""0%""}","{""width"":""100%""}",,true,
+header.sticky,"header",onScrollHide,0,260,"ease-in-out","{""translateY"":0}","{""translateY"":""-100%""}",,false,
+nav.open.items,".nav .item",onNavOpen,80,480,"cubic-bezier(0.22,1,0.36,1)","{""translateY"":18,""opacity"":0}","{""translateY"":0,""opacity"":1}",36,false,
+hero.eyebrow,".hero .eyebrow",onLoad,120,420,"cubic-bezier(0.22,1,0.36,1)","{""translateY"":16,""opacity"":0}","{""translateY"":0,""opacity"":1}",,true,
+hero.heading.lines,".hero .heading .line",onLoad,200,720,"cubic-bezier(0.22,1,0.36,1)","{""translateY"":32,""opacity"":0}","{""translateY"":0,""opacity"":1}",60,true,
+hero.sub,".hero .sub",onLoad,420,700,"cubic-bezier(0.22,1,0.36,1)","{""translateY"":22,""opacity"":0}","{""translateY"":0,""opacity"":1}",,true,
+hero.cta.primary,".hero .cta-primary",onLoad,600,520,"cubic-bezier(0.22,1,0.36,1)","{""scale"":0.98,""opacity"":0}","{""scale"":1,""opacity"":1}",,true,
+hero.visual,".hero .visual",onLoad,260,900,"cubic-bezier(0.22,1,0.36,1)","{""translateY"":40,""opacity"":0,""clipPath"":""inset(100% 0 0 0)""}","{""translateY"":0,""opacity"":1,""clipPath"":""inset(0 0 0 0)""}",,true,
+cards.card,".cards .card",onEnterViewport,80,640,"cubic-bezier(0.22,1,0.36,1)","{""translateY"":22,""opacity"":0}","{""translateY"":0,""opacity"":1}",80,true,
+feature.list.item,".features .item",onEnterViewport,120,680,"cubic-bezier(0.22,1,0.36,1)","{""translateY"":24,""opacity"":0}","{""translateY"":0,""opacity"":1}",66,true,
+parallax.back,".parallax .layer-back",onScroll,0,0,"linear","{""translateY"":0}","{""translateY"":""-10%""}",,false,
+parallax.mid,".parallax .layer-mid",onScroll,0,0,"linear","{""translateY"":0}","{""translateY"":""-6%""}",,false,
+parallax.front,".parallax .layer-front",onScroll,0,0,"linear","{""translateY"":0}","{""translateY"":""-3%""}",,false,
+svg.stroke,".svg-stroke",onEnterViewport,240,620,"cubic-bezier(0.22,1,0.36,1)","{""strokeDashoffset"":""100%""}","{""strokeDashoffset"":""0%""}",,true,
+modal.backdrop,".modal .backdrop",onClickOpen,0,280,"linear","{""opacity"":0}","{""opacity"":0.48}",,false,
+modal.container,".modal .container",onClickOpen,0,420,"cubic-bezier(0.22,1,0.36,1)","{""scale"":0.96,""translateY"":18,""opacity"":0}","{""scale"":1,""translateY"":0,""opacity"":1}",,false,
+tooltip,".tooltip",onHover,120,260,"cubic-bezier(0.22,1,0.36,1)","{""translateY"":8,""opacity"":0}","{""translateY"":0,""opacity"":1}",,false,
+toast,".toast",onEmit,0,380,"cubic-bezier(0.22,1,0.36,1)","{""translateY"":20,""opacity"":0}","{""translateY"":0,""opacity"":1}",,false,4000
+button.press,"button",onPress,0,120,"ease-out","{""scale"":1}","{""scale"":0.985}",,false,
+
+
